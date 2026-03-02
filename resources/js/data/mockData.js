@@ -1,0 +1,211 @@
+export const vendors = [
+    {
+        id: 'v1',
+        name: 'TechStore',
+        slug: 'techstore',
+        tagline: 'Premium electronics & gadgets at unbeatable prices',
+        avatar: 'T',
+        banner: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=400&fit=crop',
+        rating: 4.9,
+        reviewCount: 2847,
+        totalSales: '12.4K',
+        responseRate: '98%',
+        responseTime: '< 1 hour',
+        memberSince: 'March 2022',
+        followers: 3210,
+        description: 'TechStore is a premium electronics retailer specializing in cutting-edge gadgets, audio equipment, and smart devices. We pride ourselves on offering authentic products with fast shipping and exceptional support.',
+        accentColor: '#4F46E5'
+    },
+    {
+        id: 'v2',
+        name: 'LuxeDecor',
+        slug: 'luxedecor',
+        tagline: 'Minimalist furniture & curated home artifacts',
+        avatar: 'L',
+        banner: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&h=400&fit=crop',
+        rating: 4.7,
+        reviewCount: 1250,
+        totalSales: '5.2K',
+        responseRate: '95%',
+        responseTime: '2 hours',
+        memberSince: 'January 2023',
+        followers: 1840,
+        description: 'LuxeDecor brings minimalist elegance to your living space. We curate pieces that blend form and function, sourced from sustainable artisans globally.',
+        accentColor: '#1a1a1a'
+    },
+    {
+        id: 'v3',
+        name: 'AquaSport',
+        slug: 'aquasport',
+        tagline: 'High-performance gear for the modern adventurer',
+        avatar: 'A',
+        banner: 'https://images.unsplash.com/photo-1511216335778-7cb8f49fa7a3?w=1200&h=400&fit=crop',
+        rating: 4.8,
+        reviewCount: 890,
+        totalSales: '3.8K',
+        responseRate: '99%',
+        responseTime: '30 mins',
+        memberSince: 'June 2022',
+        followers: 2100,
+        description: 'From deep-sea diving to mountain trekking, AquaSport provides the gear you need to push your limits. Engineered for performance and durability.',
+        accentColor: '#0EA5E9'
+    },
+    {
+        id: 'v4',
+        name: 'NatureBite',
+        slug: 'naturebite',
+        tagline: 'Organic harvests & farm-to-table essential snacks',
+        avatar: 'N',
+        banner: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&h=400&fit=crop',
+        rating: 4.9,
+        reviewCount: 3420,
+        totalSales: '18.1K',
+        responseRate: '97%',
+        responseTime: '1 hour',
+        memberSince: 'November 2021',
+        followers: 5600,
+        description: 'NatureBite connects you with organic farms for the freshest snacks and pantry staples. 100% natural, zero preservatives, purely nutritious.',
+        accentColor: '#10B981'
+    },
+    {
+        id: 'v5',
+        name: 'UrbanThreads',
+        slug: 'urbanthreads',
+        tagline: 'Sartorial excellence for the modern minimalist',
+        avatar: 'U',
+        banner: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop',
+        rating: 4.8,
+        reviewCount: 1540,
+        totalSales: '8.2K',
+        responseRate: '96%',
+        responseTime: '1 hour',
+        memberSince: 'August 2022',
+        followers: 4200,
+        description: 'UrbanThreads redefines contemporary fashion with clean silhouettes and premium fabrics. Our collections are designed for those who value timeless style over fleeting trends.',
+        accentColor: '#000000'
+    },
+    {
+        id: 'v6',
+        name: 'ZenWellness',
+        slug: 'zenwellness',
+        tagline: 'Holistic tools for a balanced, conscious lifestyle',
+        avatar: 'Z',
+        banner: 'https://images.unsplash.com/photo-1545208393-216c7ad81645?w=1200&h=400&fit=crop',
+        rating: 4.9,
+        reviewCount: 920,
+        totalSales: '4.5K',
+        responseRate: '98%',
+        responseTime: '45 mins',
+        memberSince: 'January 2024',
+        followers: 2800,
+        description: 'ZenWellness provides curated equipment and accessories for yoga, meditation, and mindful living. Elevate your practice with our ethically sourced, sustainable products.',
+        accentColor: '#8B5CF6'
+    },
+    {
+        id: 'v7',
+        name: 'GourmetGrind',
+        slug: 'gourmetgrind',
+        tagline: 'Precision tools for the serious coffee enthusiast',
+        avatar: 'G',
+        banner: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&h=400&fit=crop',
+        rating: 4.7,
+        reviewCount: 750,
+        totalSales: '3.1K',
+        responseRate: '94%',
+        responseTime: '2 hours',
+        memberSince: 'May 2023',
+        followers: 1500,
+        description: 'From artisanal roasts to professional-grade grinders, GourmetGrind is dedicated to the perfect cup. We source directly from farmers and engineering pioneers.',
+        accentColor: '#78350F'
+    },
+    {
+        id: 'v8',
+        name: 'SilverLinens',
+        slug: 'silverlinens',
+        tagline: 'Exceptional comfort for the modern sanctuary',
+        avatar: 'S',
+        banner: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1200&h=400&fit=crop',
+        rating: 4.8,
+        reviewCount: 1100,
+        totalSales: '6.4K',
+        responseRate: '97%',
+        responseTime: '1 hour',
+        memberSince: 'October 2022',
+        followers: 3400,
+        description: 'SilverLinens specializes in premium bedding and bath essentials. Our high-thread-count fabrics and innovative textures bring five-star luxury to your home.',
+        accentColor: '#94A3B8'
+    },
+    {
+        id: 'v9',
+        name: 'PeakPerformance',
+        slug: 'peakperformance',
+        tagline: 'Technically advanced gear for elite athletes',
+        avatar: 'P',
+        banner: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1200&h=400&fit=crop',
+        rating: 4.9,
+        reviewCount: 2100,
+        totalSales: '10.5K',
+        responseRate: '99%',
+        responseTime: '30 mins',
+        memberSince: 'February 2022',
+        followers: 7200,
+        description: 'PeakPerformance is at the intersection of sports and technology. Our gear is tested by pros to ensure you have the competitive edge in every discipline.',
+        accentColor: '#EF4444'
+    }
+];
+
+export const products = [
+    // TechStore
+    { id: 1, name: 'Premium Wireless Headphones ANC', slug: 'premium-wireless-headphones-anc', vendorSlug: 'techstore', price: 249.99, originalPrice: 349.99, rating: 4.8, reviewCount: 1247, image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop', stock: 15 },
+    { id: 2, name: 'Smart Watch Pro - Titanium', slug: 'smart-watch-pro-titanium', vendorSlug: 'techstore', price: 599.00, originalPrice: 699.00, rating: 4.9, reviewCount: 856, image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop', stock: 8 },
+    { id: 6, name: 'Mechanical Keyboard - Cherry MX', slug: 'mechanical-keyboard-cherry-mx', vendorSlug: 'techstore', price: 179.99, originalPrice: null, rating: 4.8, reviewCount: 934, image: 'https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400&h=400&fit=crop', stock: 20 },
+    { id: 11, name: 'Portable Bluetooth Speaker', slug: 'portable-bluetooth-speaker', vendorSlug: 'techstore', price: 79.99, originalPrice: 99.99, rating: 4.4, reviewCount: 892, image: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop', stock: 22 },
+
+    // LuxeDecor
+    { id: 101, name: 'Minimalist Velvet Armchair', slug: 'minimalist-velvet-armchair', vendorSlug: 'luxedecor', price: 899.99, originalPrice: 1199.99, rating: 4.9, reviewCount: 45, image: 'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=400&fit=crop', stock: 5 },
+    { id: 102, name: 'Ceramic Arch Vase Set', slug: 'ceramic-arch-vase-set', vendorSlug: 'luxedecor', price: 129.00, originalPrice: null, rating: 4.7, reviewCount: 156, image: 'https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=400&h=400&fit=crop', stock: 25 },
+    { id: 103, name: 'Brushed Brass Table Lamp', slug: 'brushed-brass-lamp', vendorSlug: 'luxedecor', price: 215.00, originalPrice: 285.00, rating: 4.8, reviewCount: 89, image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=400&fit=crop', stock: 12 },
+    { id: 104, name: 'Abstract Textile Wall Art', slug: 'abstract-textile-art', vendorSlug: 'luxedecor', price: 350.00, originalPrice: null, rating: 4.9, reviewCount: 32, image: 'https://images.unsplash.com/photo-1513519247388-4e2826672051?w=400&h=400&fit=crop', stock: 8 },
+
+    // AquaSport
+    { id: 201, name: 'Pro-Dive Waterproof Watch', slug: 'pro-dive-watch', vendorSlug: 'aquasport', price: 450.00, originalPrice: 599.00, rating: 4.8, reviewCount: 220, image: 'https://images.unsplash.com/photo-1524338198850-8a2ff63aaceb?w=400&h=400&fit=crop', stock: 15 },
+    { id: 202, name: 'Ultralight Graphite Kayak Oar', slug: 'graphite-kayak-oar', vendorSlug: 'aquasport', price: 189.99, originalPrice: null, rating: 4.9, reviewCount: 65, image: 'https://images.unsplash.com/photo-1521444477879-195c8623b302?w=400&h=400&fit=crop', stock: 30 },
+    { id: 203, name: 'Performance Wet Suit 3mm', slug: 'performance-wet-suit', vendorSlug: 'aquasport', price: 299.00, originalPrice: 399.00, rating: 4.7, reviewCount: 112, image: 'https://images.unsplash.com/photo-1518049360731-32823ff2c0a8?w=400&h=400&fit=crop', stock: 20 },
+    { id: 204, name: 'Dynamic Grip Hiking Boots', slug: 'dynamic-grip-boots', vendorSlug: 'aquasport', price: 165.00, originalPrice: 220.00, rating: 4.6, reviewCount: 432, image: 'https://images.unsplash.com/photo-1520639889313-751999ad9947?w=400&h=400&fit=crop', stock: 45 },
+
+    // NatureBite
+    { id: 301, name: 'Artisan Raw Honey Jar', slug: 'artisan-raw-honey', vendorSlug: 'naturebite', price: 24.99, originalPrice: null, rating: 5.0, reviewCount: 1240, image: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&h=400&fit=crop', stock: 100 },
+    { id: 302, name: 'Organic Cold-Pressed Olive Oil', slug: 'organic-olive-oil', vendorSlug: 'naturebite', price: 35.00, originalPrice: 45.00, rating: 4.9, reviewCount: 856, image: 'https://images.unsplash.com/photo-1474979266404-7eaacbadcbaf?w=400&h=400&fit=crop', stock: 60 },
+    { id: 303, name: 'Premium Trail Mix Pack', slug: 'premium-trail-mix', vendorSlug: 'naturebite', price: 18.50, originalPrice: null, rating: 4.8, reviewCount: 532, image: 'https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=400&h=400&fit=crop', stock: 200 },
+    { id: 304, name: 'Smoked Himalayan Rock Salt', slug: 'smoked-rock-salt', vendorSlug: 'naturebite', price: 12.99, originalPrice: 19.99, rating: 4.9, reviewCount: 215, image: 'https://images.unsplash.com/photo-1504633273414-231b38237e6f?w=400&h=400&fit=crop', stock: 150 },
+
+    // UrbanThreads
+    { id: 401, name: 'Minimalist Cashmere Overcoat', slug: 'cashmere-overcoat', vendorSlug: 'urbanthreads', price: 449.00, originalPrice: 599.00, rating: 4.9, reviewCount: 128, image: 'https://images.unsplash.com/photo-1539533377285-a764d88e6353?w=400&h=400&fit=crop', stock: 8 },
+    { id: 402, name: 'Structured Linen Blazer', slug: 'linen-blazer', vendorSlug: 'urbanthreads', price: 289.00, originalPrice: null, rating: 4.7, reviewCount: 95, image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=400&fit=crop', stock: 12 },
+    { id: 403, name: 'Raw Denim Slim-Fit Jeans', slug: 'raw-denim-jeans', vendorSlug: 'urbanthreads', price: 165.00, originalPrice: 210.00, rating: 4.8, reviewCount: 342, image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop', stock: 25 },
+    { id: 404, name: 'Hand-Stitched Silk Scarf', slug: 'silk-scarf', vendorSlug: 'urbanthreads', price: 85.00, originalPrice: 110.00, rating: 4.9, reviewCount: 64, image: 'https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&h=400&fit=crop', stock: 40 },
+
+    // ZenWellness
+    { id: 501, name: 'Eco-Grip Cork Yoga Mat', slug: 'cork-yoga-mat', vendorSlug: 'zenwellness', price: 95.00, originalPrice: 125.00, rating: 4.9, reviewCount: 420, image: 'https://images.unsplash.com/photo-1544126592-807daf21565c?w=400&h=400&fit=crop', stock: 50 },
+    { id: 502, name: 'Zafu Meditation Cushion', slug: 'meditation-cushion', vendorSlug: 'zenwellness', price: 65.00, originalPrice: null, rating: 4.8, reviewCount: 185, image: 'https://images.unsplash.com/photo-1592186842340-085750059bf1?w=400&h=400&fit=crop', stock: 35 },
+    { id: 503, name: 'Crystal Singing Bowl Set', slug: 'singing-bowl-set', vendorSlug: 'zenwellness', price: 350.00, originalPrice: 450.00, rating: 5.0, reviewCount: 56, image: 'https://images.unsplash.com/photo-1512418490979-373f1d374ce7?w=400&h=400&fit=crop', stock: 10 },
+    { id: 504, name: 'Organic Bamboo Yoga Bolster', slug: 'yoga-bolster', vendorSlug: 'zenwellness', price: 79.00, originalPrice: 99.00, rating: 4.7, reviewCount: 230, image: 'https://images.unsplash.com/photo-1591343395902-1adcb454c2e4?w=400&h=400&fit=crop', stock: 28 },
+
+    // GourmetGrind
+    { id: 601, name: 'Dual-Fan Precision Grinder', slug: 'precision-grinder', vendorSlug: 'gourmetgrind', price: 499.00, originalPrice: 650.00, rating: 4.9, reviewCount: 88, image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop', stock: 15 },
+    { id: 602, name: 'Copper Goose-Neck Kettle', slug: 'copper-kettle', vendorSlug: 'gourmetgrind', price: 145.00, originalPrice: null, rating: 4.8, reviewCount: 142, image: 'https://images.unsplash.com/photo-1577935048577-3e5cf666ec17?w=400&h=400&fit=crop', stock: 22 },
+    { id: 603, name: 'Hand-Blown Glass Chemex', slug: 'glass-chemex', vendorSlug: 'gourmetgrind', price: 85.00, originalPrice: 110.00, rating: 4.7, reviewCount: 310, image: 'https://images.unsplash.com/photo-1544787210-2211d44b565a?w=400&h=400&fit=crop', stock: 45 },
+    { id: 604, name: 'Ethiopian Heirloom Beans 1kg', slug: 'ethiopian-coffee-beans', vendorSlug: 'gourmetgrind', price: 42.00, originalPrice: 55.00, rating: 5.0, reviewCount: 1240, image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop', stock: 100 },
+
+    // SilverLinens
+    { id: 701, name: '800TC Egyptian Cotton Sheet', slug: 'egyptian-cotton-sheets', vendorSlug: 'silverlinens', price: 185.00, originalPrice: 250.00, rating: 4.9, reviewCount: 520, image: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=400&fit=crop', stock: 30 },
+    { id: 702, name: 'Cloud-Pure Down Comforter', slug: 'down-comforter', vendorSlug: 'silverlinens', price: 320.00, originalPrice: null, rating: 4.8, reviewCount: 235, image: 'https://images.unsplash.com/photo-1505691722718-4684375a9732?w=400&h=400&fit=crop', stock: 18 },
+    { id: 703, name: 'Stone-Washed Linen Duvet', slug: 'linen-duvet-cover', vendorSlug: 'silverlinens', price: 215.00, originalPrice: 295.00, rating: 4.7, reviewCount: 182, image: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=400&h=400&fit=crop', stock: 25 },
+    { id: 704, name: 'Premium Silk Pillowcase Set', slug: 'silk-pillowcase-set', vendorSlug: 'silverlinens', price: 75.00, originalPrice: 95.00, rating: 4.9, reviewCount: 640, image: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=400&fit=crop', stock: 60 },
+
+    // PeakPerformance
+    { id: 801, name: 'Aerodynamic Carbon Fiber Bike', slug: 'carbon-fiber-bike', vendorSlug: 'peakperformance', price: 4500.00, originalPrice: 5999.00, rating: 5.0, reviewCount: 42, image: 'https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=400&h=400&fit=crop', stock: 3 },
+    { id: 802, name: 'Pro-Level Weight-Lifting Rack', slug: 'weight-lifting-rack', vendorSlug: 'peakperformance', price: 1200.00, originalPrice: null, rating: 4.9, reviewCount: 88, image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=400&fit=crop', stock: 12 },
+    { id: 803, name: 'Smart Compression Recovery Boots', slug: 'compression-boots', vendorSlug: 'peakperformance', price: 850.00, originalPrice: 1100.00, rating: 4.8, reviewCount: 156, image: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=400&fit=crop', stock: 20 },
+    { id: 804, name: 'High-Altitude Training Mask', slug: 'training-mask', vendorSlug: 'peakperformance', price: 125.00, originalPrice: 175.00, rating: 4.7, reviewCount: 312, image: 'https://images.unsplash.com/photo-1534367507873-d2d7e24c79d2?w=400&h=400&fit=crop', stock: 45 },
+];
